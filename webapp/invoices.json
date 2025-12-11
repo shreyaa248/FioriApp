@@ -1,0 +1,44 @@
+{
+    "Invoices":[
+        {
+            "ProductName":"Pineapple",
+            "Quantity":21,
+            "ExtendedPrice":87.2,
+            "ShipperName":"Mango Bite.",
+            "ShippedDate": "2002-08-24T00:00:00",
+            "Status":"A"
+        },
+        {
+            "ProductName":"Blueberry Icecream",
+            "Quantity":3,
+            "ExtendedPrice":90,
+            "ShipperName":"Frozen Inc.",
+            "ShippedDate": "2002-06-24T00:00:00",
+            "Status":"A"
+        },
+        {
+            "ProductName":"Chocolate Icecream",
+            "Quantity":3,
+            "ExtendedPrice":100,
+            "ShipperName":"Frozen Inc.",
+            "ShippedDate": "2002-05-24T00:00:00",
+            "Status":"A"
+        },
+        {
+            "ProductName":"Mango",
+            "Quantity":30,
+            "ExtendedPrice":100,
+            "ShipperName":"Mango Bite.",
+            "ShippedDate": "2002-04-24T00:00:00",
+            "Status":"B"
+        }, 
+        {
+            "ProductName":"Bread",
+            "Quantity":1,
+            "ExtendedPrice":10,
+            "ShipperName":"Health Factory",
+            "ShippedDate": "2002-10-24T00:00:00",
+            "Status":"A"
+        }                             
+    ]
+}

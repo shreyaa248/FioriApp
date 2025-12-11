@@ -1,0 +1,11 @@
+{
+    "name": "ui5learningproject1",
+    "version": "1.0.0",
+    "description": "Shreya's UI5 walkthrough app",
+    "scripts": {
+        "start": "ui5 serve -o index.html"
+    },
+    "devDependencies": {
+        "ui5-middleware-simpleproxy": "^3.6.0"
+    }
+}
